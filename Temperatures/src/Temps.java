@@ -2,13 +2,13 @@ import javax.swing.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-public class Main extends JFrame {
+public class Temps extends JFrame {
     JLabel value,result;
     JTextField tx1, tx2, tx3, tx4;
     JButton bt,exit;
     JComboBox cb2,cb1;
      String temp [] = {"Celcius","Farenheit","Kelvin"};
-    Main() {
+    Temps() {
         setLayout(null);
         setSize(300, 280);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -71,7 +71,7 @@ public class Main extends JFrame {
          });
     }
         public static void main (String[]args){
-            Main mv = new Main();
+            Temps mv = new Temps();
  mv.setVisible(true);
         }
     }
