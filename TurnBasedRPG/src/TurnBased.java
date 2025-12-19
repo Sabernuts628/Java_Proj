@@ -89,9 +89,10 @@ public class TurnBased {
 
                 }
 
-                //BLOCK
-            }
-            if (choice.equalsIgnoreCase("b")) {
+                        Currentenemy = possibleEnemies[randomIndex];
+                    }
+                    break;
+                case "R":
 
                 System.out.println("");
                 if (misc.Diceroll() == 6) {
