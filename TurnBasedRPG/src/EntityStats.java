@@ -1,15 +1,15 @@
 public class EntityStats {
     private String name;
-    private int attack;
-    private int health;
-    private int speed;
-    private int defence;
+    private double attack;
+    private double health;
+    private double speed;
+    private double defence;
 
     // array
     private String Moname;
 
 
-    public EntityStats(String name, int attack, int health, int defence, int speed) {
+    public EntityStats(String name, double attack, double health, double defence, double speed) {
 
         this.name = name;
         this.attack = attack;
@@ -22,26 +22,26 @@ public class EntityStats {
 
     @Override
     public String toString() {
-        return name + "[HP: " + health + ", Atk: " + attack + ", Def: " + defence + ", Speed: " + speed + "]";
+        return name + "[HP: " + health + ", Atk: " + attack + ", Defence: " + defence + ", Speed: " + speed + "]";
     }
 
 
-    public int hp() {
+    public double hp() {
         return this.health;
 
 
     }
 
-    public int atk() {
+    public double atk() {
 
         return this.attack;
 
 
     }
 
-    public int getdamage(int damage) {
+    public double getdamage(double damage) {
 
-        int finaldamage = damage;
+        double finaldamage = damage;
 
          this.health -= finaldamage;
         if (finaldamage < 1) finaldamage = 1;
@@ -50,7 +50,7 @@ public class EntityStats {
 
     }
 
-    public int finalhealth() {
+    public double finalhealth() {
 
         if (this.health <= 0) {
             this.health = 0;
